@@ -1,0 +1,25 @@
+\RequirePackage{fontspec}
+\RequirePackage{polyglossia}
+
+% English
+\setmainlanguage{english}
+\setmainfont{Times New Roman}
+
+% Times New Roman used
+\newfontfamily{\englishfont}[Mapping=tex-text, Ligatures=TeX]{Times New Roman}
+
+
+
+
+% Bangla
+\setotherlanguage[numerals=Devanagari]{bengali}
+\newfontfamily\bengalifont[Script=Bengali]{Noto Sans Bengali}
+\newfontfamily\bengalifontbf[Script=Bengali]{Noto Sans Bengali}
+\newfontfamily\bengalifonttt[Script=Bengali]{Noto Sans Bengali}
+\newfontfamily\bengalifontsf[Script=Bengali]{Noto Sans Bengali}
+\newfontfamily\bengalifontit[Script=Bengali]{Noto Sans Bengali}
+
+% Shorthand for Bangla
+\long\def\bengalitext#1{\begin{bengali}
+    #1
+  \end{bengali}}

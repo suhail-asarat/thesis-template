@@ -1,0 +1,71 @@
+\RequirePackage{latexrelease}[2022-06-01]
+\documentclass[12pt,notitlepage,oneside]{report}
+\usepackage{xcolor} % Add xcolor for proper color support
+\usepackage{thesis}
+% Uncomment the following line if you need to write in Bangla
+% \usepackage{usebangla}
+% Uncomment any of the following lines should you need to
+% suppress the LOF, or LOT or LOA
+
+% \suppresslistoffigures 
+% \suppresslistoftables
+
+
+% For index creation, comment this out if you do not want to create an
+% index
+\usepackage{wrapfig} % For wrapping figures
+\usepackage{makecell} % For makecell command in tables
+\usepackage{algorithm} % For algorithm environment
+\usepackage{algpseudocode} %
+\makeindex[intoc]
+\makeindex[intoc]
+\usepackage{amsmath}
+\usepackage{algpseudocode}
+\usepackage{caption}
+\usepackage{longtable}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{adjustbox}
+\usepackage{fancyhdr}
+% Set the page style globally to have page numbers in the lower middle
+\pagestyle{fancy}
+% Clear all the headers and footers
+\fancyhf{} 
+% Place the page number in the center of the footer
+\fancyfoot[C]{\thepage}
+
+% Set chapter title page to use the same page style
+\fancypagestyle{plain}{ % This is for the plain style used for chapter pages
+    \fancyhf{} 
+    \fancyfoot[C]{\thepage}
+}
+\setcounter{tocdepth}{3}  % Set depth of sections in the Table of Contents to include subsubsection
+\setcounter{secnumdepth}{3}  % Set depth of numbering to include subsubsection
+
+% Redefine section headings to be uppercase (centering handled by titleformat in thesis.sty)
+\renewcommand{\contentsname}{\MakeUppercase{Contents}} % Contents in uppercase
+\renewcommand{\listfigurename}{\MakeUppercase{List of Figures}} % List of Figures in uppercase
+\renewcommand{\listtablename}{\MakeUppercase{List of Tables}} % List of Tables in uppercase
+\renewcommand{\listalgorithmname}{\MakeUppercase{List of Algorithms}} % List of Algorithms in uppercase
+
+\begin{document}
+
+% Edit as needed below this line
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Chapter-1 
+\input{chapter1.tex}
+% Chapter-2 
+\input{chapter2.tex}
+% Chapter-3 
+\input{chapter3.tex}
+% Chapter-4
+\input{chapter4.tex}
+% Chapter-5
+\input{chapter5.tex}
+% Bibliographies and appendices
+\bibliographystyle{ieeetr}%plain,abbry,acm,ieeetr,unsrt,apalike,siam.
+\bibliography{references.bib}
+
+\input{chapter6.tex}
+\end{document}
