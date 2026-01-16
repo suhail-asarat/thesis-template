@@ -1,0 +1,15 @@
+*.lot
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.idx
+*.loa
+*.lof
+*.ind
+*.log
+*.out
+*.toc
+*.ilg
+main.synctex.gz
