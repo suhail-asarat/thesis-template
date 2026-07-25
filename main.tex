@@ -1,5 +1,5 @@
 \documentclass[12pt,notitlepage,oneside]{report}
-\RequirePackage{latexrelease}[2022-06-01]
+% \RequirePackage{latexrelease}[2022-06-01] % Commented out to suppress info message
 \usepackage{xcolor} % Add xcolor for proper color support
 \usepackage{thesis}
 % Uncomment the following line if you need to write in Bangla
@@ -26,19 +26,7 @@
 \usepackage{booktabs}
 \usepackage{array}
 \usepackage{adjustbox}
-\usepackage{fancyhdr}
-% Set the page style globally to have page numbers in the lower middle
-\pagestyle{fancy}
-% Clear all the headers and footers
-\fancyhf{} 
-% Place the page number in the center of the footer
-\fancyfoot[C]{\thepage}
-
-% Set chapter title page to use the same page style
-\fancypagestyle{plain}{ % This is for the plain style used for chapter pages
-    \fancyhf{} 
-    \fancyfoot[C]{\thepage}
-}
+% Set depth of sections in the Table of Contents to include subsubsection
 \setcounter{tocdepth}{3}  % Set depth of sections in the Table of Contents to include subsubsection
 \setcounter{secnumdepth}{3}  % Set depth of numbering to include subsubsection
 
@@ -64,6 +52,10 @@
 % Edit as needed below this line
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
+% If you include computer disks, the guidelines require an entry in the
+% Table of Contents. You can add it right below this comment using:
+% \addcontentsline{toc}{chapter}{Computer Disks}
+%
 % Chapter-1 
 \input{chapter1.tex}
 % Chapter-2 

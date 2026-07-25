@@ -43,7 +43,8 @@
 
 % Caption setup
 \RequirePackage{caption} 
-\captionsetup[table]{skip=2.50mm}
+\captionsetup{font=normalsize, labelfont=bf, justification=centering, singlelinecheck=false}
+\captionsetup[table]{position=top, skip=2.50mm}
 
 % 1.5 spacing
 \RequirePackage{setspace}
@@ -320,6 +321,12 @@
     \listofalgorithms
     \thispagestyle{roman}
     }
+
+  % List of Abbreviations
+  \cleardoublepage
+  \input{inputs/abbreviations.tex}
+  \thispagestyle{roman}
+
 }
 % Starting materials
 \def\st@rtingm@teri@ls{
@@ -330,32 +337,30 @@
   \pagenumbering{roman}
   \setcounter{page}{1}
   
-  \thesiscandidatesdeclaration
+  \thesiscertificationpage
 
   \cleardoublepage
-  \thesiscertificationpage
+  \thesiscandidatesdeclaration
 
   \cleardoublepage
   \thesisacknowledgement
 
   \cleardoublepage
-  \listsandtoc
-
-  
-  \cleardoublepage
   \thesisabstract
   
-  
+  \cleardoublepage
+  \listsandtoc
 }
 
 % Fancy page style
 \RequirePackage{fancyhdr}
+\setlength{\headheight}{14.5pt}
 \fancyhf{}
 \renewcommand{\headrulewidth}{0.0mm}
 \renewcommand{\footrulewidth}{0.0mm}
 \fancyheadoffset[R]{0.075\textwidth}
 %\fancyhead[L]{\slshape \rightmark}
-\fancyhead[R]{\textbf{\thepage}}
+\fancyhead[R]{\thepage}
 
  
 % Starting materials
@@ -377,8 +382,6 @@
 
 \fancypagestyle{plain}{%
   \fancyhf{} % Clear all header and footer fields
-  \fancyheadoffset[R]{0.075\textwidth} % Offset for header on the right
-  \fancyhead[R]{\textbf{\thepage}} % Page number at the top-right corner
   \renewcommand{\headrulewidth}{0.0mm} % No header rule
   \renewcommand{\footrulewidth}{0.0mm} % No footer rule
 }
@@ -387,18 +390,18 @@
 
 % Redefine chapter format for center alignment
 \titleformat{\chapter}[display]
-  {\normalfont\LARGE\bfseries\centering} % Format: size, bold, and center
+  {\normalfont\fontsize{14}{16.8}\selectfont\bfseries\centering} % Format: 14pt, bold, and center
   {Chapter \thechapter}  % Chapter number
   {1pt}                 % Space between number and title
-  {\LARGE}                % Title size
+  {\fontsize{14}{16.8}\selectfont\MakeUppercase} % Title size and uppercase
   \titlespacing*{\chapter}{0pt}{-20pt}{40pt}
   
 % Format for unnumbered chapters (Contents, List of Figures, etc.)
 \titleformat{name=\chapter,numberless}[display]
-  {\normalfont\LARGE\bfseries\centering} % Format: size, bold, and center
+  {\normalfont\fontsize{14}{16.8}\selectfont\bfseries\centering} % Format: 14pt, bold, and center
   {}                    % No chapter number
   {0pt}                 % No space between number and title
-  {\LARGE}              % Title size
+  {\fontsize{14}{16.8}\selectfont\MakeUppercase} % Title size and uppercase
   \titlespacing*{name=\chapter,numberless}{0pt}{-40pt}{40pt}
   
   \onehalfspacing
